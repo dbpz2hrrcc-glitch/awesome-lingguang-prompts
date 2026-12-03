@@ -1,8 +1,10 @@
-# 灵光 · 高性价比人生指南
+# 灵光人生指南
 
 按主题找问题，把合适的话复制给灵光，再根据自己的实际情况调整。
 
 使用入口：[灵光](https://www.lingguang.com/chat)
+
+[来源与改写](来源与改写.md) · [使用与许可说明](使用与许可说明.md)
 
 ## 目录
 
@@ -767,4 +769,4 @@
 
 原作：[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)。
 参考版本：[49fceab4254c8c2df0f7cdb1b2959cab6c451b96](https://github.com/eternity4719/HowToLiveBetter/tree/49fceab4254c8c2df0f7cdb1b2959cab6c451b96)。
-许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，完整许可见 [LICENSE](LICENSE)。
+许可：[知识共享 署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。请阅读[中文使用与许可说明](使用与许可说明.md)；完整条款见[许可原文](LICENSE)。
